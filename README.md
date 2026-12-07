@@ -1,4 +1,4 @@
-# AI & Society — Eindhoven Region
+# AI & Society Eindhoven
 
 An open research space exploring how artificial intelligence is changing society in the Eindhoven region.
 
